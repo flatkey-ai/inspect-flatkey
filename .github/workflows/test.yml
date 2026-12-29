@@ -26,3 +26,22 @@ jobs:
       - run: ruff format --check .
       - run: mypy
       - run: pytest
+
+  price-list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - name: Read the live price list, as an eval does
+        run: |
+          python - <<'PY'
+          from inspect_flatkey._prices import price_list
+
+          models = price_list()
+          with_context = sum(model.context_tokens is not None for model in models.values())
+          print(f"{len(models)} models with prices, {with_context} with a context window")
+          assert len(models) > 30 and with_context > 30
+          PY
