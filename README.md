@@ -1,6 +1,8 @@
 # inspect-flatkey
 
-[Inspect](https://inspect.aisi.org.uk/) is the evaluation framework of the UK AI Security Institute. This package adds [Flatkey](https://flatkey.ai/?utm_source=inspect&utm_medium=plugin&utm_campaign=own_inspect) to it as a model provider: one API key for DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models, paid by use.
+[Inspect](https://inspect.aisi.org.uk/) is the evaluation framework of the UK AI Security Institute. This package adds Flatkey's chat models to it, paid by use.
+
+[Flatkey](https://flatkey.ai/?utm_source=inspect&utm_medium=plugin&utm_campaign=own_inspect) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM).
 
 - **The cost of every eval.** Inspect ships without prices. This package reads Flatkey's public price list, so the log shows what each sample cost and `--cost-limit` works.
 - **Context windows.** They come from the same list, so Inspect's compaction knows how much fits into a model.
