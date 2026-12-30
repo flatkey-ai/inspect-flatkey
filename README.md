@@ -4,7 +4,7 @@
 
 [Flatkey](https://flatkey.ai/?utm_source=inspect&utm_medium=plugin&utm_campaign=own_inspect) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM).
 
-- **The cost of every eval.** Inspect ships without prices. This package reads Flatkey's public price list, so the log shows what each sample cost and `--cost-limit` works.
+- **The cost of every eval.** Inspect ships without prices. This package reads Flatkey's public price list, so the log shows an estimated cost for each sample, and `--cost-limit` applies to that estimate.
 - **Context windows.** They come from the same list, so Inspect's compaction knows how much fits into a model.
 - **Thinking.** `--reasoning-effort` is sent as a level that the model has. Thinking text goes back to the model together with the results of its tools.
 
